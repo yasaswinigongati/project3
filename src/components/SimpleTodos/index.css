@@ -37,8 +37,47 @@
 @media screen and (min-width: 768px) {
   .heading {
     font-size: 40px;
-    margin-bottom: 36px;
+    margin-bottom: 32px;
   }
+}
+
+.add-todo-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 560px;
+  margin-bottom: 28px;
+}
+
+.todo-input {
+  flex: 1;
+  padding: 10px 14px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  color: #000000;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.todo-input:focus {
+  border-color: #ff8542;
+}
+
+.add-btn {
+  background-color: #ff8542;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+  flex-shrink: 0;
 }
 
 .todos-list {
